@@ -187,13 +187,13 @@
   "unknownBreakdownMethodology": null,
   "slug": "hyperliquid",
   "protocolType": "protocol",
-  "total24h": 41202,
+  "total24h": 68138,
   "total48hto24h": 1589743,
-  "total7d": 20335770,
-  "total30d": 96821990,
-  "total1y": 896813472.6899999,
-  "annualized1y": 896813472.6899999,
-  "totalAllTime": 1815886794.6900005,
+  "total7d": 20362706,
+  "total30d": 96848926,
+  "total1y": 896840408.6899999,
+  "annualized1y": 896840408.6899999,
+  "totalAllTime": 1815913730.6900005,
   "totalDataChart": [
     [
       1734912000,
@@ -3021,7 +3021,7 @@
     ],
     [
       1795910400,
-      41202
+      68138
     ]
   ],
   "totalDataChartBreakdown": [
@@ -10286,32 +10286,34 @@
       1795910400,
       {
         "Hyperliquid L1": {
-          "Hyperliquid Spot Orderbook": 41202
+          "Hyperliquid HLP": 17658,
+          "Hyperliquid Spot Orderbook": 41202,
+          "Hyperliquid Outcomes": 9278
         }
       }
     ]
   ],
-  "change_1d": -97.41,
+  "change_1d": -95.71,
   "chainBreakdown": {
     "Hyperliquid L1": {
-      "total24h": 41202,
+      "total24h": 68138,
       "total48hto24h": 1589743,
-      "totalLastFullDay": 41202,
-      "total7d": 20335770,
+      "totalLastFullDay": 68138,
+      "total7d": 20362706,
       "total14dto7d": 26952582,
-      "total30d": 96821990,
+      "total30d": 96848926,
       "total60dto30d": 86482840,
-      "total1y": 896813472.6899999,
+      "total1y": 896840408.6899999,
       "total7DaysAgo": 2699458,
       "total30DaysAgo": 4862900,
-      "totalAllTime": 1815886794.6900005,
-      "average1y": 2457023.212849315,
-      "monthlyAverage1y": 74791786.59913315,
-      "change_1d": -97.41,
-      "change_7d": -98.47,
-      "change_1m": -99.15,
-      "change_7dover7d": -24.55,
-      "change_30dover30d": 11.96
+      "totalAllTime": 1815913730.6900005,
+      "average1y": 2457097.010109589,
+      "monthlyAverage1y": 74794032.9877359,
+      "change_1d": -95.71,
+      "change_7d": -97.48,
+      "change_1m": -98.6,
+      "change_7dover7d": -24.45,
+      "change_30dover30d": 11.99
     }
   }
 }
