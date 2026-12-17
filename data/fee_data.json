@@ -192,11 +192,11 @@
   "slug": "hyperliquid",
   "protocolType": "protocol",
   "total24h": 3674513,
-  "total48hto24h": 3302325,
-  "total7d": 20661507,
-  "total30d": 121959806,
-  "total1y": 917745825.6899999,
-  "annualized1y": 917745825.6899999,
+  "total48hto24h": 3674513,
+  "total7d": 16201797,
+  "total30d": 118317450,
+  "total1y": 915774882.6899999,
+  "annualized1y": 918290747.7523352,
   "totalAllTime": 1853886051.6900005,
   "totalDataChart": [
     [
@@ -10537,27 +10537,26 @@
       }
     ]
   ],
-  "change_1d": 11.27,
+  "change_1d": 0,
   "chainBreakdown": {
     "Hyperliquid L1": {
       "total24h": 3674513,
-      "total48hto24h": 3302325,
-      "totalLastFullDay": 3674513,
-      "total7d": 20661507,
-      "total14dto7d": 42656622,
-      "total30d": 121959806,
-      "total60dto30d": 102074074,
-      "total1y": 917745825.6899999,
-      "total7DaysAgo": 2853541,
-      "total30DaysAgo": 4142032,
+      "total48hto24h": 3674513,
+      "total7d": 16201797,
+      "total14dto7d": 44328227,
+      "total30d": 118317450,
+      "total60dto30d": 104004203,
+      "total1y": 915774882.6899999,
+      "total7DaysAgo": 4459710,
+      "total30DaysAgo": 3642356,
       "totalAllTime": 1853886051.6900005,
-      "average1y": 2514372.125178082,
-      "monthlyAverage1y": 76537487.49042082,
-      "change_1d": 11.27,
-      "change_7d": 28.77,
-      "change_1m": -11.29,
-      "change_7dover7d": -51.56,
-      "change_30dover30d": 19.48
+      "average1y": 2515865.0623351648,
+      "monthlyAverage1y": 76582932.49748242,
+      "change_1d": 0,
+      "change_7d": -17.61,
+      "change_1m": 0.88,
+      "change_7dover7d": -63.45,
+      "change_30dover30d": 13.76
     }
   }
 }
