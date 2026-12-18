@@ -193,11 +193,11 @@
   "protocolType": "protocol",
   "total24h": 3777354,
   "total48hto24h": 3441915,
-  "total7d": 20275290,
-  "total30d": 121830766,
-  "total1y": 920067153.6899999,
-  "annualized1y": 920067153.6899999,
-  "totalAllTime": 1861025916.6900005,
+  "total7d": 20323213,
+  "total30d": 121878689,
+  "total1y": 920115076.6899999,
+  "annualized1y": 920115076.6899999,
+  "totalAllTime": 1861073839.6900005,
   "totalDataChart": [
     [
       1734912000,
@@ -3085,7 +3085,7 @@
     ],
     [
       1797206400,
-      3302325
+      3350248
     ],
     [
       1797292800,
@@ -10527,8 +10527,9 @@
       1797206400,
       {
         "Hyperliquid L1": {
-          "Hyperliquid HLP": 17200,
+          "Hyperliquid HLP": 17793,
           "Hyperliquid Perps": 3280105,
+          "Hyperliquid Spot Orderbook": 47330,
           "Hyperliquid Outcomes": 5020
         }
       }
@@ -10573,21 +10574,21 @@
       "total24h": 3777354,
       "total48hto24h": 3441915,
       "totalLastFullDay": 3777354,
-      "total7d": 20275290,
+      "total7d": 20323213,
       "total14dto7d": 35307831,
-      "total30d": 121830766,
+      "total30d": 121878689,
       "total60dto30d": 105103000,
-      "total1y": 920067153.6899999,
+      "total1y": 920115076.6899999,
       "total7DaysAgo": 3145776,
       "total30DaysAgo": 3705953,
-      "totalAllTime": 1861025916.6900005,
-      "average1y": 2520731.927917808,
-      "monthlyAverage1y": 76731079.88581808,
+      "totalAllTime": 1861073839.6900005,
+      "average1y": 2520863.223808219,
+      "monthlyAverage1y": 76735076.53272219,
       "change_1d": 9.75,
       "change_7d": 20.08,
       "change_1m": 1.93,
-      "change_7dover7d": -42.58,
-      "change_30dover30d": 15.92
+      "change_7dover7d": -42.44,
+      "change_30dover30d": 15.96
     }
   }
 }
