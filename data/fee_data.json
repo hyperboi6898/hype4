@@ -21,7 +21,8 @@
     "Hyperliquid HLP",
     "Hyperliquid Perps",
     "Hyperliquid Spot Orderbook",
-    "Hyperliquid Outcomes"
+    "Hyperliquid Outcomes",
+    "Hyperliquid Earn"
   ],
   "childProtocols": [
     {
@@ -165,6 +166,30 @@
         },
         "HoldersRevenue": {
           "Token Buy Back": "99% of outcome fees net of builder-code fees, used to buy back HYPE."
+        }
+      },
+      "unknownBreakdownMethodology": null
+    },
+    {
+      "name": "Hyperliquid Earn",
+      "defillamaId": "9180",
+      "displayName": "Hyperliquid Earn",
+      "methodologyURL": "https://github.com/DefiLlama/dimension-adapters/blob/master/fees/hyperliquid-earn.ts",
+      "methodology": {
+        "UserFees": "Interest paid by borrowers",
+        "Fees": "Interest paid by borrowers on HyperCore lending (manual borrows and portfolio margin), as a daily run-rate from the current reserve states: borrowed amount x yearly borrow rate, scaled to one day.",
+        "Revenue": "None. The 10% of borrow interest that Hyperliquid holds back is a buffer for future liquidations and is counted as supply side.",
+        "ProtocolRevenue": "None. The 10% of borrow interest that Hyperliquid holds back is a buffer for future liquidations and is counted as supply side.",
+        "SupplySideRevenue": "Interest earned by suppliers, plus the 10% of borrow interest that Hyperliquid holds back as a buffer for future liquidations. Supplied HYPE and BTC are collateral and earn no interest."
+      },
+      "defaultChartView": null,
+      "breakdownMethodology": {
+        "Fees": {
+          "Borrow Interest": "Borrowed amount x oracle price x yearly borrow rate, scaled to one day and summed over the reserves."
+        },
+        "SupplySideRevenue": {
+          "Borrow Interest To Suppliers": "Supplied amount x oracle price x yearly supply rate, scaled to one day and summed over the reserves.",
+          "Borrow Interest To Liquidation Buffer": "Borrow interest less the interest earned by suppliers: the 10% that Hyperliquid holds back as a buffer for future liquidations."
         }
       },
       "unknownBreakdownMethodology": null
@@ -3119,6 +3144,10 @@
     [
       1797897600,
       4224280
+    ],
+    [
+      1797984000,
+      54099
     ]
   ],
   "totalDataChartBreakdown": [
@@ -10640,6 +10669,14 @@
           "Hyperliquid Perps": 4108783,
           "Hyperliquid Spot Orderbook": 84599,
           "Hyperliquid Outcomes": 5818
+        }
+      }
+    ],
+    [
+      1797984000,
+      {
+        "Hyperliquid L1": {
+          "Hyperliquid Earn": 54099
         }
       }
     ]
