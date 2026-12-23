@@ -193,6 +193,7 @@
   "protocolType": "protocol",
   "total24h": 4224280,
   "total48hto24h": 2779084,
+  "totalLastFullDay": 4224280,
   "total7d": 22158590,
   "total30d": 116614522,
   "total1y": 925682882.69,
