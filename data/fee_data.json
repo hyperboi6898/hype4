@@ -216,14 +216,14 @@
   "unknownBreakdownMethodology": null,
   "slug": "hyperliquid",
   "protocolType": "protocol",
-  "total24h": 2725848,
-  "total48hto24h": 3168924,
-  "totalLastFullDay": 2725848,
-  "total7d": 20590503,
-  "total30d": 112895126,
-  "total1y": 930783336.69,
-  "annualized1y": 930783336.69,
-  "totalAllTime": 1885024018.6900005,
+  "total24h": 1730525,
+  "total48hto24h": 2725848,
+  "totalLastFullDay": 1730525,
+  "total7d": 20016424,
+  "total30d": 112346357,
+  "total1y": 930858419.69,
+  "annualized1y": 930858419.69,
+  "totalAllTime": 1886754543.6900005,
   "totalDataChart": [
     [
       1734912000,
@@ -3159,7 +3159,11 @@
     ],
     [
       1798243200,
-      54602
+      1730525
+    ],
+    [
+      1798329600,
+      54336
     ]
   ],
   "totalDataChartBreakdown": [
@@ -10724,32 +10728,43 @@
       1798243200,
       {
         "Hyperliquid L1": {
-          "Hyperliquid Earn": 54602
+          "Hyperliquid HLP": 8049,
+          "Hyperliquid Perps": 1634081,
+          "Hyperliquid Spot Orderbook": 33812,
+          "Hyperliquid Earn": 54583
+        }
+      }
+    ],
+    [
+      1798329600,
+      {
+        "Hyperliquid L1": {
+          "Hyperliquid Earn": 54336
         }
       }
     ]
   ],
-  "change_1d": -13.98,
+  "change_1d": -36.51,
   "chainBreakdown": {
     "Hyperliquid L1": {
-      "total24h": 2725848,
-      "total48hto24h": 3168924,
-      "totalLastFullDay": 2725848,
-      "total7d": 20590503,
-      "total14dto7d": 20858561,
-      "total30d": 112895126,
-      "total60dto30d": 114911059,
-      "total1y": 930783336.69,
-      "total7DaysAgo": 3359676,
-      "total30DaysAgo": 4270039,
-      "totalAllTime": 1885024018.6900005,
-      "average1y": 2550091.3333972604,
-      "monthlyAverage1y": 77624780.18861261,
-      "change_1d": -13.98,
-      "change_7d": -18.87,
-      "change_1m": -36.16,
-      "change_7dover7d": -1.29,
-      "change_30dover30d": -1.75
+      "total24h": 1730525,
+      "total48hto24h": 2725848,
+      "totalLastFullDay": 1730525,
+      "total7d": 20016424,
+      "total14dto7d": 21659158,
+      "total30d": 112346357,
+      "total60dto30d": 114806239,
+      "total1y": 930858419.69,
+      "total7DaysAgo": 2304604,
+      "total30DaysAgo": 2279294,
+      "totalAllTime": 1886754543.6900005,
+      "average1y": 2550297.0402465756,
+      "monthlyAverage1y": 77631041.90510577,
+      "change_1d": -36.51,
+      "change_7d": -24.91,
+      "change_1m": -24.08,
+      "change_7dover7d": -7.58,
+      "change_30dover30d": -2.14
     }
   }
 }
