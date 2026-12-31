@@ -216,7 +216,7 @@
   "unknownBreakdownMethodology": null,
   "slug": "hyperliquid",
   "protocolType": "protocol",
-  "total24h": 3148004,
+  "total24h": 3146388,
   "total48hto24h": 2618199,
   "totalLastFullDay": 3146597,
   "total7d": 18281597,
@@ -3179,7 +3179,7 @@
     ],
     [
       1798675200,
-      55937
+      54321
     ]
   ],
   "totalDataChartBreakdown": [
@@ -10804,15 +10804,15 @@
       1798675200,
       {
         "Hyperliquid L1": {
-          "Hyperliquid Earn": 55937
+          "Hyperliquid Earn": 54321
         }
       }
     ]
   ],
-  "change_1d": 20.24,
+  "change_1d": 20.17,
   "chainBreakdown": {
     "Hyperliquid L1": {
-      "total24h": 3148004,
+      "total24h": 3146388,
       "total48hto24h": 2618199,
       "totalLastFullDay": 3146597,
       "total7d": 18281597,
@@ -10825,9 +10825,9 @@
       "totalAllTime": 1897410843.6900005,
       "average1y": 2565210.8594246577,
       "monthlyAverage1y": 78085018.56088658,
-      "change_1d": 20.24,
-      "change_7d": 1.02,
-      "change_1m": -17.42,
+      "change_1d": 20.17,
+      "change_7d": 0.97,
+      "change_1m": -17.46,
       "change_7dover7d": -16.27,
       "change_30dover30d": 0.67
     }
