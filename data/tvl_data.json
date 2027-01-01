@@ -5205,10 +5205,14 @@
   },
   {
     "date": "2026-12-31",
-    "totalLiquidityUSD": 7124305813
+    "totalLiquidityUSD": 7118954289
   },
   {
-    "date": "2026-12-31",
-    "totalLiquidityUSD": 7124305813
+    "date": "2027-01-01",
+    "totalLiquidityUSD": 7118703469
+  },
+  {
+    "date": "2027-01-01",
+    "totalLiquidityUSD": 7117691436
   }
 ]
